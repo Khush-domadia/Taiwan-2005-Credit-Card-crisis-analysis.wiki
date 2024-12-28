@@ -1,4 +1,3 @@
-![Screenshot 2024-12-06 203313](https://github.com/user-attachments/assets/938458a0-1bd5-4832-ba13-d8388f22c9dd)
 ![Screenshot 2024-12-13 180811](https://github.com/user-attachments/assets/81ac164d-229b-424a-a88d-77654b221c33)
 ![Screenshot 2024-12-13 181051](https://github.com/user-attachments/assets/867f5113-63be-4a6c-92ed-251b96d00bd1)
 ![Screenshot 2024-12-13 181139](https://github.com/user-attachments/assets/7b8fea41-3419-4e70-8ac9-045c554f1a93)
